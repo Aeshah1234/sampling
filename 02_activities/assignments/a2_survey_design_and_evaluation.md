@@ -40,39 +40,60 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: #1 
 
 Describe the purpose of your survey:
-```
-write your answer here...
-```
+
+This survey aims to identify the factors contributing to high turnover rate among entry-level and junior employees at a tech company. The survey will also collect employee feedback on workplace satisfaction, compensation, career development, and organizational culture to help the company develop strategies for improving employee retention. 
+
 
 Describe your target population, sampling frame, sampling units, and observational units:
-```
-write your answer here...
-```
+
+Target population: all entry-level and junior staff working at the company, as well as former employees who left within 18 months. 
+Sampling frame: employee records containing current and former staff 
+Sampling unit: employee 
+Sampling strategy: stratified random sampling with staff grouped by department to ensure representation across all areas of the company 
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
-```
+1. What is your current job grade and position level? 
+2. Which department do you work in? 
+3. How long have you worked in your current role? 
+4. How long have you been employed by the company? 
+5. On a scale of 1-5, how satisfied are you with your current job? 
+    1 lowest, 5 highest
+6. Do you believe you are fairly compensated for your work and skills? 
+    Scale: strongly agree to strongly disagree
+7. Do you feel you have opporunities for career growth? 
+    yes, no, unsure
+8. How would you rate your relationship with your direct supervisor? 
+    Poor, Good, Excellent
+9. What factors might make you leave your role? 
+    Select all that apply: workload, management, compensation, career advancment, company culture, others
+10. What changes could the company make to improve employee statisfaction and retention?
+
+Survey Notes:
+A. The format of the questions will be changed to reflect a version better suited for former employees. 
+B. Question 10 will be an open ended question. 
+    
 
 ## Part B - Survey Evaluation:
 
 Identify and describe survey features:
 
-```
-write your answer here
-```
+1. Sample type: probability sample using a stratified sample design 
+2. Sample size: around 24,000 respondents 
+3. Target population: The 2018 GSS GVP collected data from persons aged 15 years and over living in private households in Canada, excluding residents of the Yukon, Northwest Territories and Nunavut and full time residents of institutions.
+4. Sampling frame: household 
+5. Survey mode(s): E-questionnaire or telephone interviews 
+6. Timeline: Sept 4, 2018 - Dec 28, 2018 
+7. Response rate: 41.9%
+8. Weights: person-level survey weights were created and weighting adjustments accounted for selection probabilities, noresponse, and calibration to known population totals. Boostrap weights were also provided for variance estimation. 
+9. Data processing: responses have gone under coding, editing, validation, consistency checks, derivation of analytical variables, and weighting. 
+10. Cleaning, imputation, etc: Data was subjected to edit checks and logical consistency checks. Missing or inconsistent responses were corrected where possible through automated and manual editing procedures. Some variables were imputed when necessary to improve the completeness and anlaytical usefulness. Furthermore, "Imputation was carried out in nine steps. The first step consisted of imputing personal income and family income. The next three steps involved imputing the formal volunteering variables in the master file. Steps five and six were imputing the informal volunteering variables in the master file. Finally, the last three steps involved imputing variables in the donation file and the solicitation methods in the master file." 
+11. Sources of error: There were a number of error sources including sampling, coverage, nonresponse, measurement, processing, and coding errors. 
+12. Limitations, known biases, etc: Excluding territorial residents and institutionalized populations. Self-reported measures of vulnterring, donations, and participation may be affected by social desirability bias. 
+13. Link to documentation and any additional sources used: Information for the above answers were extracted from this webpage:https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234. Where "" was used, it meant, I have copied the information as is. 
 
 ## Rubric
 
